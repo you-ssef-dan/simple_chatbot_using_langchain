@@ -1,0 +1,11 @@
+# Data
+data/
+
+# Vector Store 
+store/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
